@@ -2,5 +2,5 @@
 
 ## Topics
 
-### [API Architecture](/API-Architecture)
+### [API Architecture](wiki/API-Architecture)
 ### [Usage](https://github.com/ksurendra/coinbase-cloud-java/wiki/Usage)
