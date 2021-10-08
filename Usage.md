@@ -1,6 +1,6 @@
 # Applications
 
-Coinbase Cloud has 5 main applications
+Coinbase Cloud applications:
 
 ## 1. Exchange
 
