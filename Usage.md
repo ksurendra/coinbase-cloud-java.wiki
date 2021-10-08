@@ -6,4 +6,4 @@ Coinbase Cloud has 5 main applications
 4. Rosetta: Standardize integrations between blockchains and crypto services
 5. Query & Transact (QT): Easily access data and transact with secure, managed read/write nodes.
 6. Participate: Run nodes to secure networks and earn participatory rewards
-7. [Sign in with Coinbase](wiki/Signin-with-Coinbase): Simplify onboarding by enabling users to log in with Coinbase
+7. [Sign in with Coinbase](/Signin-with-Coinbase): Simplify onboarding by enabling users to log in with Coinbase
